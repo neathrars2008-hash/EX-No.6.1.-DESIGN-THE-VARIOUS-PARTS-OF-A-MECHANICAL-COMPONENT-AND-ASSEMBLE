@@ -88,7 +88,8 @@ If the components do not fit properly into the slots, it can be moved into the s
 
 ## OUTPUT:
 
-<img width="1498" height="1050" alt="image" src="https://github.com/user-attachments/assets/7b34ac0d-3602-442d-bede-c241f47a58f7" />
+<img width="1490" height="1056" alt="image" src="https://github.com/user-attachments/assets/59ed6a3f-35f2-4cff-8f76-522f17a187d7" />
+
 
 
 ## RESULT:
